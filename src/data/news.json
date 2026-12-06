@@ -2,10 +2,33 @@
   "news": [
     {
       "id": 1,
-      "title": "הרחבת הגישה לבינה מלאכותית עבור עובדי ציבור בקליפורניה",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "originalTitle": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "headline": "התקדמות משמעותית בתחום",
+      "summary": "חדשות חמות מעולם הבינה המלאכותית. לפרטים המלאים, בקרו בקישור המקורי.",
+      "summaryBullets": [
+        "הודעה רשמית מחברת הטכנולוגיה המובילה",
+        "צפי להשפעה משמעותית על השוק",
+        "פרטים מלאים בקישור המקורי"
+      ],
+      "category": "מחקר",
+      "source": "OpenAI Blog",
+      "sourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "sourceType": "official",
+      "sourceTypeHebrew": "מקור רשמי",
+      "sourceIcon": "verified",
+      "favicon": "/favicons/openai-com.ico",
+      "timeAgo": "לפני יום",
+      "isBreaking": true,
+      "isVerified": true,
+      "isHebrew": false
+    },
+    {
+      "id": 2,
+      "title": "Expanding AI access for California’s public servants",
       "originalTitle": "Expanding AI access for California’s public servants",
       "headline": "פיתוח חדש פותח אפשרויות",
-      "summary": "הרחבת הגישה לבינה מלאכותית עבור עובדי ציבור בקליפורניה. פיתוח חדש פותח אפשרויות",
+      "summary": "חדשות חמות מעולם הבינה המלאכותית. לפרטים המלאים, בקרו בקישור המקורי.",
       "summaryBullets": [
         "הודעה רשמית מחברת הטכנולוגיה המובילה",
         "צפי להשפעה משמעותית על השוק",
@@ -18,17 +41,17 @@
       "sourceTypeHebrew": "מקור רשמי",
       "sourceIcon": "verified",
       "favicon": "/favicons/openai-com.ico",
-      "timeAgo": "לפני יום",
-      "isBreaking": true,
+      "timeAgo": "לפני 2 ימים",
+      "isBreaking": false,
       "isVerified": true,
       "isHebrew": false
     },
     {
-      "id": 2,
-      "title": "סיירה משלימה 3 חודשי עבודה ביומיים עם Codex",
+      "id": 3,
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
       "originalTitle": "Sierra completes 3 months of work in 2 days with Codex",
-      "headline": "התקדמות משמעותית בתחום",
-      "summary": "סיירה משלימה 3 חודשי עבודה ביומיים עם Codex. התקדמות משמעותית בתחום",
+      "headline": "פיתוח חדש פותח אפשרויות",
+      "summary": "חדשות חמות מעולם הבינה המלאכותית. לפרטים המלאים, בקרו בקישור המקורי.",
       "summaryBullets": [
         "הודעה רשמית מחברת הטכנולוגיה המובילה",
         "צפי להשפעה משמעותית על השוק",
@@ -41,17 +64,17 @@
       "sourceTypeHebrew": "מקור רשמי",
       "sourceIcon": "verified",
       "favicon": "/favicons/openai-com.ico",
-      "timeAgo": "לפני יום",
+      "timeAgo": "לפני 2 ימים",
       "isBreaking": false,
       "isVerified": true,
       "isHebrew": false
     },
     {
-      "id": 3,
-      "title": "גילעד שיינר מ- NVIDIA : הרשת מחברת מתלי שרתים ל'מחשב אחד'",
+      "id": 4,
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
       "originalTitle": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-      "headline": "חומרה חדשה תאיץ את עולם ה-AI",
-      "summary": "גילעד שיינר מ- NVIDIA : הרשת מחברת מתלי שרתים ל'מחשב אחד'. חומרה חדשה תאיץ את עולם ה-AI",
+      "headline": "פריצת דרך בתחום החומרה",
+      "summary": "חדשות חמות מעולם הבינה המלאכותית. לפרטים המלאים, בקרו בקישור המקורי.",
       "summaryBullets": [
         "הודעה רשמית מחברת הטכנולוגיה המובילה",
         "צפי להשפעה משמעותית על השוק",
@@ -64,17 +87,17 @@
       "sourceTypeHebrew": "מקור רשמי",
       "sourceIcon": "verified",
       "favicon": "/favicons/nvidia-com.ico",
-      "timeAgo": "לפני יום",
+      "timeAgo": "לפני 2 ימים",
       "isBreaking": false,
       "isVerified": true,
       "isHebrew": false
     },
     {
-      "id": 4,
-      "title": "ממתג תאורה לעמעם: ולדימיר טרוי וורן ברקלי מ- NVIDIA על מרכזי נתונים שעובדים עם הרשת",
+      "id": 5,
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
       "originalTitle": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-      "headline": "מחקר חדש חושף תובנות מרתקות",
-      "summary": "ממתג תאורה לעמעם: ולדימיר טרוי וורן ברקלי מ- NVIDIA על מרכזי נתונים שעובדים עם הרשת. מחקר חדש חושף תובנות מרתקות",
+      "headline": "התקדמות משמעותית בתחום",
+      "summary": "חדשות חמות מעולם הבינה המלאכותית. לפרטים המלאים, בקרו בקישור המקורי.",
       "summaryBullets": [
         "הודעה רשמית מחברת הטכנולוגיה המובילה",
         "צפי להשפעה משמעותית על השוק",
@@ -87,17 +110,17 @@
       "sourceTypeHebrew": "מקור רשמי",
       "sourceIcon": "verified",
       "favicon": "/favicons/nvidia-com.ico",
-      "timeAgo": "לפני יום",
+      "timeAgo": "לפני 2 ימים",
       "isBreaking": false,
       "isVerified": true,
       "isHebrew": false
     },
     {
-      "id": 5,
-      "title": "סם סטנוויק מ- NVIDIA : פריצות דרך בתחום הסופר-אינטליגנציה, הסימולציה ותיקון השגיאות מאיצות את ציר הזמן הקוונטי",
+      "id": 6,
+      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
       "originalTitle": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
       "headline": "שבב חדש מבטיח ביצועים מרשימים",
-      "summary": "סם סטנוויק מ- NVIDIA : פריצות דרך בתחום הסופר-אינטליגנציה, הסימולציה ותיקון השגיאות מאיצות את ציר הזמן הקוונטי. שבב חדש מבטיח ביצועים מרשימים",
+      "summary": "חדשות חמות מעולם הבינה המלאכותית. לפרטים המלאים, בקרו בקישור המקורי.",
       "summaryBullets": [
         "הודעה רשמית מחברת הטכנולוגיה המובילה",
         "צפי להשפעה משמעותית על השוק",
@@ -110,29 +133,6 @@
       "sourceTypeHebrew": "מקור רשמי",
       "sourceIcon": "verified",
       "favicon": "/favicons/nvidia-com.ico",
-      "timeAgo": "לפני יום",
-      "isBreaking": false,
-      "isVerified": true,
-      "isHebrew": false
-    },
-    {
-      "id": 6,
-      "title": "איך אנחנו מודדים התאמה",
-      "originalTitle": "How we measure alignment",
-      "headline": "פיתוח חדש פותח אפשרויות",
-      "summary": "איך אנחנו מודדים התאמה. פיתוח חדש פותח אפשרויות",
-      "summaryBullets": [
-        "הודעה רשמית מחברת הטכנולוגיה המובילה",
-        "צפי להשפעה משמעותית על השוק",
-        "פרטים מלאים בקישור המקורי"
-      ],
-      "category": "מחקר",
-      "source": "OpenAI Blog",
-      "sourceUrl": "https://openai.com/index/how-we-measure-alignment",
-      "sourceType": "official",
-      "sourceTypeHebrew": "מקור רשמי",
-      "sourceIcon": "verified",
-      "favicon": "/favicons/openai-com.ico",
       "timeAgo": "לפני 2 ימים",
       "isBreaking": false,
       "isVerified": true,
@@ -184,10 +184,10 @@
     },
     {
       "id": 9,
-      "title": "ככל שגוברים החששות בנוגע לבטיחות בינה מלאכותית, שלושה חלוצים טוענים בעד שמירה על פתיחות",
+      "title": "As AI safety concerns mount, three pioneers make the case for staying open",
       "originalTitle": "As AI safety concerns mount, three pioneers make the case for staying open",
       "headline": "מחקר חדש חושף תובנות מרתקות",
-      "summary": "ככל שגוברים החששות בנוגע לבטיחות בינה מלאכותית, שלושה חלוצים טוענים בעד שמירה על פתיחות. מחקר חדש חושף תובנות מרתקות",
+      "summary": "חדשות חמות מעולם הבינה המלאכותית. לפרטים המלאים, בקרו בקישור המקורי.",
       "summaryBullets": [
         "סיקור מקיף מאתר טכנולוגיה מוביל",
         "ניתוח השלכות על התעשייה",
@@ -200,17 +200,17 @@
       "sourceTypeHebrew": "חדשות טכנולוגיה",
       "sourceIcon": "tech",
       "favicon": "/favicons/techcrunch-com.ico",
-      "timeAgo": "לפני 114 ימים",
+      "timeAgo": "לפני 115 ימים",
       "isBreaking": false,
       "isVerified": false,
       "isHebrew": false
     },
     {
       "id": 10,
-      "title": "Converge Bio מגייסת 25 מיליון דולר, בתמיכת Bessemer ומנהלים מ- Meta , OpenAI , Wiz",
+      "title": "Converge Bio raises $25M, backed by Bessemer and execs from Meta, OpenAI, Wiz",
       "originalTitle": "Converge Bio raises $25M, backed by Bessemer and execs from Meta, OpenAI, Wiz",
-      "headline": "משקיעים מאמינים בטכנולוגיה",
-      "summary": "Converge Bio מגייסת 25 מיליון דולר, בתמיכת Bessemer ומנהלים מ- Meta , OpenAI , Wiz. משקיעים מאמינים בטכנולוגיה",
+      "headline": "השקעה ענקית מעידה על פוטנציאל",
+      "summary": "חדשות חמות מעולם הבינה המלאכותית. לפרטים המלאים, בקרו בקישור המקורי.",
       "summaryBullets": [
         "סיקור מקיף מאתר טכנולוגיה מוביל",
         "ניתוח השלכות על התעשייה",
@@ -223,7 +223,7 @@
       "sourceTypeHebrew": "חדשות טכנולוגיה",
       "sourceIcon": "tech",
       "favicon": "/favicons/techcrunch-com.ico",
-      "timeAgo": "לפני 326 ימים",
+      "timeAgo": "לפני 327 ימים",
       "isBreaking": false,
       "isVerified": false,
       "isHebrew": false
@@ -266,7 +266,7 @@
       "category": "וידאו"
     }
   ],
-  "lastUpdated": "2026-12-05T16:41:23.040Z",
+  "lastUpdated": "2026-12-06T16:42:19.172Z",
   "sources": {
     "official": [
       "OpenAI Blog",
