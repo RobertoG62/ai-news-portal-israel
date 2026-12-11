@@ -2,56 +2,56 @@
   "news": [
     {
       "id": 1,
-      "title": "OpenAI ו-Moonshot משתפות פעולה כדי להציג התערבויות מוקדמות יותר שיעזרו למנוע נזק הקשור לאלימות",
-      "originalTitle": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "headline": "התקדמות משמעותית בתחום",
-      "summary": "OpenAI ו-Moonshot משתפות פעולה כדי להציג התערבויות מוקדמות יותר שיעזרו למנוע נזק הקשור לאלימות. התקדמות משמעותית בתחום",
+      "title": "השקעה בסן פרנסיסקו",
+      "originalTitle": "Investing in San Francisco",
+      "headline": "גיוס הון משמעותי בתעשיית ה-AI",
+      "summary": "השקעה בסן פרנסיסקו. גיוס הון משמעותי בתעשיית ה-AI",
       "summaryBullets": [
         "הודעה רשמית מחברת הטכנולוגיה המובילה",
         "צפי להשפעה משמעותית על השוק",
         "פרטים מלאים בקישור המקורי"
       ],
-      "category": "מחקר",
+      "category": "מימון",
       "source": "OpenAI Blog",
-      "sourceUrl": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "sourceUrl": "https://openai.com/index/investing-in-san-francisco-housing",
       "sourceType": "official",
       "sourceTypeHebrew": "מקור רשמי",
       "sourceIcon": "verified",
       "favicon": "/favicons/openai-com.ico",
-      "timeAgo": "לפני 4 שעות",
+      "timeAgo": "לפני 9 שעות",
       "isBreaking": true,
       "isVerified": true,
       "isHebrew": false
     },
     {
       "id": 2,
-      "title": "איך מאזדה ו- OpenAI חושבות מחדש על עיצוב רכב עם Astra",
-      "originalTitle": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "headline": "פיתוח חדש פותח אפשרויות",
-      "summary": "איך מאזדה ו- OpenAI חושבות מחדש על עיצוב רכב עם Astra. פיתוח חדש פותח אפשרויות",
+      "title": "הוקרה לפעילי זכויות אדם",
+      "originalTitle": "Honoring human rights defenders",
+      "headline": "מגמות חדשות בשוק",
+      "summary": "הוקרה לפעילי זכויות אדם. מגמות חדשות בשוק",
       "summaryBullets": [
         "הודעה רשמית מחברת הטכנולוגיה המובילה",
         "צפי להשפעה משמעותית על השוק",
         "פרטים מלאים בקישור המקורי"
       ],
-      "category": "מחקר",
+      "category": "שווקים",
       "source": "OpenAI Blog",
-      "sourceUrl": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "sourceUrl": "https://openai.com/index/honoring-human-rights-defenders",
       "sourceType": "official",
       "sourceTypeHebrew": "מקור רשמי",
       "sourceIcon": "verified",
       "favicon": "/favicons/openai-com.ico",
-      "timeAgo": "לפני 6 שעות",
+      "timeAgo": "לפני 10 שעות",
       "isBreaking": false,
       "isVerified": true,
       "isHebrew": false
     },
     {
       "id": 3,
-      "title": "כמה מים וחשמל צורכת בינה מלאכותית?",
-      "originalTitle": "How much water and electricity does AI use?",
+      "title": "מידע נוסף בנושא פרטיות עבור משתמשים באוסטרליה",
+      "originalTitle": "Additional privacy information for Australian users",
       "headline": "פיתוח חדש פותח אפשרויות",
-      "summary": "כמה מים וחשמל צורכת בינה מלאכותית?. פיתוח חדש פותח אפשרויות",
+      "summary": "מידע נוסף בנושא פרטיות עבור משתמשים באוסטרליה. פיתוח חדש פותח אפשרויות",
       "summaryBullets": [
         "הודעה רשמית מחברת הטכנולוגיה המובילה",
         "צפי להשפעה משמעותית על השוק",
@@ -59,12 +59,12 @@
       ],
       "category": "מחקר",
       "source": "OpenAI Blog",
-      "sourceUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "sourceUrl": "https://openai.com/policies/au-privacy-information",
       "sourceType": "official",
       "sourceTypeHebrew": "מקור רשמי",
       "sourceIcon": "verified",
       "favicon": "/favicons/openai-com.ico",
-      "timeAgo": "לפני 13 שעות",
+      "timeAgo": "לפני 12 שעות",
       "isBreaking": false,
       "isVerified": true,
       "isHebrew": false
@@ -73,8 +73,8 @@
       "id": 4,
       "title": "המחשב של Perplexity פועל על עיבוד מואץ של NVIDIA , ומאיץ את הפרודוקטיביות ב- NVIDIA",
       "originalTitle": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-      "headline": "מחקר חדש חושף תובנות מרתקות",
-      "summary": "המחשב של Perplexity פועל על עיבוד מואץ של NVIDIA , ומאיץ את הפרודוקטיביות ב- NVIDIA. מחקר חדש חושף תובנות מרתקות",
+      "headline": "פיתוח חדש פותח אפשרויות",
+      "summary": "המחשב של Perplexity פועל על עיבוד מואץ של NVIDIA , ומאיץ את הפרודוקטיביות ב- NVIDIA. פיתוח חדש פותח אפשרויות",
       "summaryBullets": [
         "הודעה רשמית מחברת הטכנולוגיה המובילה",
         "צפי להשפעה משמעותית על השוק",
@@ -87,7 +87,7 @@
       "sourceTypeHebrew": "מקור רשמי",
       "sourceIcon": "verified",
       "favicon": "/favicons/nvidia-com.ico",
-      "timeAgo": "לפני יום",
+      "timeAgo": "לפני 2 ימים",
       "isBreaking": false,
       "isVerified": true,
       "isHebrew": false
@@ -96,8 +96,8 @@
       "id": 5,
       "title": "התעשייה האמריקאית זקוקה לכם, אומרים הספקים של NVIDIA",
       "originalTitle": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-      "headline": "פיתוח חדש פותח אפשרויות",
-      "summary": "התעשייה האמריקאית זקוקה לכם, אומרים הספקים של NVIDIA. פיתוח חדש פותח אפשרויות",
+      "headline": "מחקר חדש חושף תובנות מרתקות",
+      "summary": "התעשייה האמריקאית זקוקה לכם, אומרים הספקים של NVIDIA. מחקר חדש חושף תובנות מרתקות",
       "summaryBullets": [
         "הודעה רשמית מחברת הטכנולוגיה המובילה",
         "צפי להשפעה משמעותית על השוק",
@@ -110,7 +110,7 @@
       "sourceTypeHebrew": "מקור רשמי",
       "sourceIcon": "verified",
       "favicon": "/favicons/nvidia-com.ico",
-      "timeAgo": "לפני יום",
+      "timeAgo": "לפני 3 ימים",
       "isBreaking": false,
       "isVerified": true,
       "isHebrew": false
@@ -119,8 +119,8 @@
       "id": 6,
       "title": "המודלים הפתוחים של NVIDIA מזמינים חוקרים לפרוץ דרך בתחומים שונים",
       "originalTitle": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-      "headline": "מחקר חדש חושף תובנות מרתקות",
-      "summary": "המודלים הפתוחים של NVIDIA מזמינים חוקרים לפרוץ דרך בתחומים שונים. מחקר חדש חושף תובנות מרתקות",
+      "headline": "פיתוח חדש פותח אפשרויות",
+      "summary": "המודלים הפתוחים של NVIDIA מזמינים חוקרים לפרוץ דרך בתחומים שונים. פיתוח חדש פותח אפשרויות",
       "summaryBullets": [
         "הודעה רשמית מחברת הטכנולוגיה המובילה",
         "צפי להשפעה משמעותית על השוק",
@@ -133,7 +133,7 @@
       "sourceTypeHebrew": "מקור רשמי",
       "sourceIcon": "verified",
       "favicon": "/favicons/nvidia-com.ico",
-      "timeAgo": "לפני 2 ימים",
+      "timeAgo": "לפני 3 ימים",
       "isBreaking": false,
       "isVerified": true,
       "isHebrew": false
@@ -200,17 +200,17 @@
       "sourceTypeHebrew": "חדשות טכנולוגיה",
       "sourceIcon": "tech",
       "favicon": "/favicons/techcrunch-com.ico",
-      "timeAgo": "לפני 119 ימים",
+      "timeAgo": "לפני 120 ימים",
       "isBreaking": false,
       "isVerified": false,
       "isHebrew": false
     },
     {
       "id": 10,
-      "title": "Converge Bio גייסה 25 מיליון דולר, בתמיכת Bessemer ומנהלים מ- Meta , OpenAI , Wiz",
+      "title": "Converge Bio גייסה 25 מיליון דולר, בתמיכת Bessemer ומנהלים מ- Meta , ‏ OpenAI , ‏Wiz",
       "originalTitle": "Converge Bio raises $25M, backed by Bessemer and execs from Meta, OpenAI, Wiz",
       "headline": "השקעה ענקית מעידה על פוטנציאל",
-      "summary": "Converge Bio גייסה 25 מיליון דולר, בתמיכת Bessemer ומנהלים מ- Meta , OpenAI , Wiz. השקעה ענקית מעידה על פוטנציאל",
+      "summary": "Converge Bio גייסה 25 מיליון דולר, בתמיכת Bessemer ומנהלים מ- Meta , ‏ OpenAI , ‏Wiz. השקעה ענקית מעידה על פוטנציאל",
       "summaryBullets": [
         "סיקור מקיף מאתר טכנולוגיה מוביל",
         "ניתוח השלכות על התעשייה",
@@ -223,7 +223,7 @@
       "sourceTypeHebrew": "חדשות טכנולוגיה",
       "sourceIcon": "tech",
       "favicon": "/favicons/techcrunch-com.ico",
-      "timeAgo": "לפני 330 ימים",
+      "timeAgo": "לפני 331 ימים",
       "isBreaking": false,
       "isVerified": false,
       "isHebrew": false
@@ -266,7 +266,7 @@
       "category": "וידאו"
     }
   ],
-  "lastUpdated": "2026-12-09T22:55:21.865Z",
+  "lastUpdated": "2026-12-11T00:51:04.374Z",
   "sources": {
     "official": [
       "OpenAI Blog",
