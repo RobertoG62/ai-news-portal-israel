@@ -2,10 +2,56 @@
   "news": [
     {
       "id": 1,
+      "title": "הכירו את GPT ‑6.3 Astra",
+      "originalTitle": "Introducing GPT‑6.3 Astra",
+      "headline": "מחקר חדש חושף תובנות מרתקות",
+      "summary": "הכירו את GPT ‑6.3 Astra. מחקר חדש חושף תובנות מרתקות",
+      "summaryBullets": [
+        "הודעה רשמית מחברת הטכנולוגיה המובילה",
+        "צפי להשפעה משמעותית על השוק",
+        "פרטים מלאים בקישור המקורי"
+      ],
+      "category": "מחקר",
+      "source": "OpenAI Blog",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "sourceType": "official",
+      "sourceTypeHebrew": "מקור רשמי",
+      "sourceIcon": "verified",
+      "favicon": "/favicons/openai-com.ico",
+      "timeAgo": "לפני 5 שעות",
+      "isBreaking": true,
+      "isVerified": true,
+      "isHebrew": false
+    },
+    {
+      "id": 2,
+      "title": "כיצד השתמשה Mozilla ב- GPT -6 Cyber כדי למצוא 146 באגים ב-Firefox",
+      "originalTitle": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "headline": "התקדמות משמעותית בתחום",
+      "summary": "כיצד השתמשה Mozilla ב- GPT -6 Cyber כדי למצוא 146 באגים ב-Firefox. התקדמות משמעותית בתחום",
+      "summaryBullets": [
+        "הודעה רשמית מחברת הטכנולוגיה המובילה",
+        "צפי להשפעה משמעותית על השוק",
+        "פרטים מלאים בקישור המקורי"
+      ],
+      "category": "מחקר",
+      "source": "OpenAI Blog",
+      "sourceUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "sourceType": "official",
+      "sourceTypeHebrew": "מקור רשמי",
+      "sourceIcon": "verified",
+      "favicon": "/favicons/openai-com.ico",
+      "timeAgo": "לפני יום",
+      "isBreaking": false,
+      "isVerified": true,
+      "isHebrew": false
+    },
+    {
+      "id": 3,
       "title": "השקעה בסן פרנסיסקו",
       "originalTitle": "Investing in San Francisco",
-      "headline": "גיוס הון משמעותי בתעשיית ה-AI",
-      "summary": "השקעה בסן פרנסיסקו. גיוס הון משמעותי בתעשיית ה-AI",
+      "headline": "השקעה ענקית מעידה על פוטנציאל",
+      "summary": "השקעה בסן פרנסיסקו. השקעה ענקית מעידה על פוטנציאל",
       "summaryBullets": [
         "הודעה רשמית מחברת הטכנולוגיה המובילה",
         "צפי להשפעה משמעותית על השוק",
@@ -18,53 +64,7 @@
       "sourceTypeHebrew": "מקור רשמי",
       "sourceIcon": "verified",
       "favicon": "/favicons/openai-com.ico",
-      "timeAgo": "לפני 9 שעות",
-      "isBreaking": true,
-      "isVerified": true,
-      "isHebrew": false
-    },
-    {
-      "id": 2,
-      "title": "הוקרה לפעילי זכויות אדם",
-      "originalTitle": "Honoring human rights defenders",
-      "headline": "מגמות חדשות בשוק",
-      "summary": "הוקרה לפעילי זכויות אדם. מגמות חדשות בשוק",
-      "summaryBullets": [
-        "הודעה רשמית מחברת הטכנולוגיה המובילה",
-        "צפי להשפעה משמעותית על השוק",
-        "פרטים מלאים בקישור המקורי"
-      ],
-      "category": "שווקים",
-      "source": "OpenAI Blog",
-      "sourceUrl": "https://openai.com/index/honoring-human-rights-defenders",
-      "sourceType": "official",
-      "sourceTypeHebrew": "מקור רשמי",
-      "sourceIcon": "verified",
-      "favicon": "/favicons/openai-com.ico",
-      "timeAgo": "לפני 10 שעות",
-      "isBreaking": false,
-      "isVerified": true,
-      "isHebrew": false
-    },
-    {
-      "id": 3,
-      "title": "מידע נוסף בנושא פרטיות עבור משתמשים באוסטרליה",
-      "originalTitle": "Additional privacy information for Australian users",
-      "headline": "פיתוח חדש פותח אפשרויות",
-      "summary": "מידע נוסף בנושא פרטיות עבור משתמשים באוסטרליה. פיתוח חדש פותח אפשרויות",
-      "summaryBullets": [
-        "הודעה רשמית מחברת הטכנולוגיה המובילה",
-        "צפי להשפעה משמעותית על השוק",
-        "פרטים מלאים בקישור המקורי"
-      ],
-      "category": "מחקר",
-      "source": "OpenAI Blog",
-      "sourceUrl": "https://openai.com/policies/au-privacy-information",
-      "sourceType": "official",
-      "sourceTypeHebrew": "מקור רשמי",
-      "sourceIcon": "verified",
-      "favicon": "/favicons/openai-com.ico",
-      "timeAgo": "לפני 12 שעות",
+      "timeAgo": "לפני יום",
       "isBreaking": false,
       "isVerified": true,
       "isHebrew": false
@@ -87,7 +87,7 @@
       "sourceTypeHebrew": "מקור רשמי",
       "sourceIcon": "verified",
       "favicon": "/favicons/nvidia-com.ico",
-      "timeAgo": "לפני 2 ימים",
+      "timeAgo": "לפני 3 ימים",
       "isBreaking": false,
       "isVerified": true,
       "isHebrew": false
@@ -96,8 +96,8 @@
       "id": 5,
       "title": "התעשייה האמריקאית זקוקה לכם, אומרים הספקים של NVIDIA",
       "originalTitle": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-      "headline": "מחקר חדש חושף תובנות מרתקות",
-      "summary": "התעשייה האמריקאית זקוקה לכם, אומרים הספקים של NVIDIA. מחקר חדש חושף תובנות מרתקות",
+      "headline": "פיתוח חדש פותח אפשרויות",
+      "summary": "התעשייה האמריקאית זקוקה לכם, אומרים הספקים של NVIDIA. פיתוח חדש פותח אפשרויות",
       "summaryBullets": [
         "הודעה רשמית מחברת הטכנולוגיה המובילה",
         "צפי להשפעה משמעותית על השוק",
@@ -110,7 +110,7 @@
       "sourceTypeHebrew": "מקור רשמי",
       "sourceIcon": "verified",
       "favicon": "/favicons/nvidia-com.ico",
-      "timeAgo": "לפני 3 ימים",
+      "timeAgo": "לפני 4 ימים",
       "isBreaking": false,
       "isVerified": true,
       "isHebrew": false
@@ -133,7 +133,7 @@
       "sourceTypeHebrew": "מקור רשמי",
       "sourceIcon": "verified",
       "favicon": "/favicons/nvidia-com.ico",
-      "timeAgo": "לפני 3 ימים",
+      "timeAgo": "לפני 4 ימים",
       "isBreaking": false,
       "isVerified": true,
       "isHebrew": false
@@ -200,17 +200,17 @@
       "sourceTypeHebrew": "חדשות טכנולוגיה",
       "sourceIcon": "tech",
       "favicon": "/favicons/techcrunch-com.ico",
-      "timeAgo": "לפני 120 ימים",
+      "timeAgo": "לפני 121 ימים",
       "isBreaking": false,
       "isVerified": false,
       "isHebrew": false
     },
     {
       "id": 10,
-      "title": "Converge Bio גייסה 25 מיליון דולר, בתמיכת Bessemer ומנהלים מ- Meta , ‏ OpenAI , ‏Wiz",
+      "title": "Converge Bio גייסה 25 מיליון דולר, בתמיכת Bessemer ומנהלים מ- Meta , OpenAI , Wiz",
       "originalTitle": "Converge Bio raises $25M, backed by Bessemer and execs from Meta, OpenAI, Wiz",
       "headline": "השקעה ענקית מעידה על פוטנציאל",
-      "summary": "Converge Bio גייסה 25 מיליון דולר, בתמיכת Bessemer ומנהלים מ- Meta , ‏ OpenAI , ‏Wiz. השקעה ענקית מעידה על פוטנציאל",
+      "summary": "Converge Bio גייסה 25 מיליון דולר, בתמיכת Bessemer ומנהלים מ- Meta , OpenAI , Wiz. השקעה ענקית מעידה על פוטנציאל",
       "summaryBullets": [
         "סיקור מקיף מאתר טכנולוגיה מוביל",
         "ניתוח השלכות על התעשייה",
@@ -223,7 +223,7 @@
       "sourceTypeHebrew": "חדשות טכנולוגיה",
       "sourceIcon": "tech",
       "favicon": "/favicons/techcrunch-com.ico",
-      "timeAgo": "לפני 331 ימים",
+      "timeAgo": "לפני 332 ימים",
       "isBreaking": false,
       "isVerified": false,
       "isHebrew": false
@@ -266,7 +266,7 @@
       "category": "וידאו"
     }
   ],
-  "lastUpdated": "2026-12-11T00:51:04.374Z",
+  "lastUpdated": "2026-12-12T00:57:45.417Z",
   "sources": {
     "official": [
       "OpenAI Blog",
