@@ -2,10 +2,10 @@
   "news": [
     {
       "id": 1,
-      "title": "הכירו את GPT ‑6.3 Astra",
+      "title": "Introducing GPT‑6.3 Astra",
       "originalTitle": "Introducing GPT‑6.3 Astra",
       "headline": "מחקר חדש חושף תובנות מרתקות",
-      "summary": "הכירו את GPT ‑6.3 Astra. מחקר חדש חושף תובנות מרתקות",
+      "summary": "חדשות חמות מעולם הבינה המלאכותית. לפרטים המלאים, בקרו בקישור המקורי.",
       "summaryBullets": [
         "הודעה רשמית מחברת הטכנולוגיה המובילה",
         "צפי להשפעה משמעותית על השוק",
@@ -18,17 +18,17 @@
       "sourceTypeHebrew": "מקור רשמי",
       "sourceIcon": "verified",
       "favicon": "/favicons/openai-com.ico",
-      "timeAgo": "לפני 5 שעות",
+      "timeAgo": "לפני יום",
       "isBreaking": true,
       "isVerified": true,
       "isHebrew": false
     },
     {
       "id": 2,
-      "title": "כיצד השתמשה Mozilla ב- GPT -6 Cyber כדי למצוא 146 באגים ב-Firefox",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
       "originalTitle": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
       "headline": "התקדמות משמעותית בתחום",
-      "summary": "כיצד השתמשה Mozilla ב- GPT -6 Cyber כדי למצוא 146 באגים ב-Firefox. התקדמות משמעותית בתחום",
+      "summary": "חדשות חמות מעולם הבינה המלאכותית. לפרטים המלאים, בקרו בקישור המקורי.",
       "summaryBullets": [
         "הודעה רשמית מחברת הטכנולוגיה המובילה",
         "צפי להשפעה משמעותית על השוק",
@@ -48,10 +48,10 @@
     },
     {
       "id": 3,
-      "title": "השקעה בסן פרנסיסקו",
+      "title": "Investing in San Francisco",
       "originalTitle": "Investing in San Francisco",
-      "headline": "השקעה ענקית מעידה על פוטנציאל",
-      "summary": "השקעה בסן פרנסיסקו. השקעה ענקית מעידה על פוטנציאל",
+      "headline": "גיוס הון משמעותי בתעשיית ה-AI",
+      "summary": "חדשות חמות מעולם הבינה המלאכותית. לפרטים המלאים, בקרו בקישור המקורי.",
       "summaryBullets": [
         "הודעה רשמית מחברת הטכנולוגיה המובילה",
         "צפי להשפעה משמעותית על השוק",
@@ -64,17 +64,17 @@
       "sourceTypeHebrew": "מקור רשמי",
       "sourceIcon": "verified",
       "favicon": "/favicons/openai-com.ico",
-      "timeAgo": "לפני יום",
+      "timeAgo": "לפני 2 ימים",
       "isBreaking": false,
       "isVerified": true,
       "isHebrew": false
     },
     {
       "id": 4,
-      "title": "המחשב של Perplexity פועל על עיבוד מואץ של NVIDIA , ומאיץ את הפרודוקטיביות ב- NVIDIA",
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
       "originalTitle": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
       "headline": "פיתוח חדש פותח אפשרויות",
-      "summary": "המחשב של Perplexity פועל על עיבוד מואץ של NVIDIA , ומאיץ את הפרודוקטיביות ב- NVIDIA. פיתוח חדש פותח אפשרויות",
+      "summary": "חדשות חמות מעולם הבינה המלאכותית. לפרטים המלאים, בקרו בקישור המקורי.",
       "summaryBullets": [
         "הודעה רשמית מחברת הטכנולוגיה המובילה",
         "צפי להשפעה משמעותית על השוק",
@@ -87,17 +87,17 @@
       "sourceTypeHebrew": "מקור רשמי",
       "sourceIcon": "verified",
       "favicon": "/favicons/nvidia-com.ico",
-      "timeAgo": "לפני 3 ימים",
+      "timeAgo": "לפני 4 ימים",
       "isBreaking": false,
       "isVerified": true,
       "isHebrew": false
     },
     {
       "id": 5,
-      "title": "התעשייה האמריקאית זקוקה לכם, אומרים הספקים של NVIDIA",
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
       "originalTitle": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
       "headline": "פיתוח חדש פותח אפשרויות",
-      "summary": "התעשייה האמריקאית זקוקה לכם, אומרים הספקים של NVIDIA. פיתוח חדש פותח אפשרויות",
+      "summary": "חדשות חמות מעולם הבינה המלאכותית. לפרטים המלאים, בקרו בקישור המקורי.",
       "summaryBullets": [
         "הודעה רשמית מחברת הטכנולוגיה המובילה",
         "צפי להשפעה משמעותית על השוק",
@@ -110,17 +110,17 @@
       "sourceTypeHebrew": "מקור רשמי",
       "sourceIcon": "verified",
       "favicon": "/favicons/nvidia-com.ico",
-      "timeAgo": "לפני 4 ימים",
+      "timeAgo": "לפני 5 ימים",
       "isBreaking": false,
       "isVerified": true,
       "isHebrew": false
     },
     {
       "id": 6,
-      "title": "המודלים הפתוחים של NVIDIA מזמינים חוקרים לפרוץ דרך בתחומים שונים",
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
       "originalTitle": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-      "headline": "פיתוח חדש פותח אפשרויות",
-      "summary": "המודלים הפתוחים של NVIDIA מזמינים חוקרים לפרוץ דרך בתחומים שונים. פיתוח חדש פותח אפשרויות",
+      "headline": "מחקר חדש חושף תובנות מרתקות",
+      "summary": "חדשות חמות מעולם הבינה המלאכותית. לפרטים המלאים, בקרו בקישור המקורי.",
       "summaryBullets": [
         "הודעה רשמית מחברת הטכנולוגיה המובילה",
         "צפי להשפעה משמעותית על השוק",
@@ -133,7 +133,7 @@
       "sourceTypeHebrew": "מקור רשמי",
       "sourceIcon": "verified",
       "favicon": "/favicons/nvidia-com.ico",
-      "timeAgo": "לפני 4 ימים",
+      "timeAgo": "לפני 5 ימים",
       "isBreaking": false,
       "isVerified": true,
       "isHebrew": false
@@ -184,10 +184,10 @@
     },
     {
       "id": 9,
-      "title": "ככל שגוברים החששות בנוגע לבטיחות הבינה המלאכותית, שלושה חלוצים טוענים שיש להישאר פתוחים",
+      "title": "As AI safety concerns mount, three pioneers make the case for staying open",
       "originalTitle": "As AI safety concerns mount, three pioneers make the case for staying open",
-      "headline": "התקדמות משמעותית בתחום",
-      "summary": "ככל שגוברים החששות בנוגע לבטיחות הבינה המלאכותית, שלושה חלוצים טוענים שיש להישאר פתוחים. התקדמות משמעותית בתחום",
+      "headline": "מחקר חדש חושף תובנות מרתקות",
+      "summary": "חדשות חמות מעולם הבינה המלאכותית. לפרטים המלאים, בקרו בקישור המקורי.",
       "summaryBullets": [
         "סיקור מקיף מאתר טכנולוגיה מוביל",
         "ניתוח השלכות על התעשייה",
@@ -200,17 +200,17 @@
       "sourceTypeHebrew": "חדשות טכנולוגיה",
       "sourceIcon": "tech",
       "favicon": "/favicons/techcrunch-com.ico",
-      "timeAgo": "לפני 121 ימים",
+      "timeAgo": "לפני 122 ימים",
       "isBreaking": false,
       "isVerified": false,
       "isHebrew": false
     },
     {
       "id": 10,
-      "title": "Converge Bio גייסה 25 מיליון דולר, בתמיכת Bessemer ומנהלים מ- Meta , OpenAI , Wiz",
+      "title": "Converge Bio raises $25M, backed by Bessemer and execs from Meta, OpenAI, Wiz",
       "originalTitle": "Converge Bio raises $25M, backed by Bessemer and execs from Meta, OpenAI, Wiz",
-      "headline": "השקעה ענקית מעידה על פוטנציאל",
-      "summary": "Converge Bio גייסה 25 מיליון דולר, בתמיכת Bessemer ומנהלים מ- Meta , OpenAI , Wiz. השקעה ענקית מעידה על פוטנציאל",
+      "headline": "גיוס הון משמעותי בתעשיית ה-AI",
+      "summary": "חדשות חמות מעולם הבינה המלאכותית. לפרטים המלאים, בקרו בקישור המקורי.",
       "summaryBullets": [
         "סיקור מקיף מאתר טכנולוגיה מוביל",
         "ניתוח השלכות על התעשייה",
@@ -223,7 +223,7 @@
       "sourceTypeHebrew": "חדשות טכנולוגיה",
       "sourceIcon": "tech",
       "favicon": "/favicons/techcrunch-com.ico",
-      "timeAgo": "לפני 332 ימים",
+      "timeAgo": "לפני 333 ימים",
       "isBreaking": false,
       "isVerified": false,
       "isHebrew": false
@@ -266,7 +266,7 @@
       "category": "וידאו"
     }
   ],
-  "lastUpdated": "2026-12-12T00:57:45.417Z",
+  "lastUpdated": "2026-12-12T23:30:00.808Z",
   "sources": {
     "official": [
       "OpenAI Blog",
