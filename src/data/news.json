@@ -2,10 +2,10 @@
   "news": [
     {
       "id": 1,
-      "title": "להישאר מעודכנים: מדידת הפיקוח האנושי על מחקר בינה מלאכותית המתווך על ידי סוכנים",
-      "originalTitle": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "title": "הכירו את OpenAI Voyager",
+      "originalTitle": "Introducing OpenAI Voyager",
       "headline": "מחקר חדש חושף תובנות מרתקות",
-      "summary": "להישאר מעודכנים: מדידת הפיקוח האנושי על מחקר בינה מלאכותית המתווך על ידי סוכנים. מחקר חדש חושף תובנות מרתקות",
+      "summary": "הכירו את OpenAI Voyager. מחקר חדש חושף תובנות מרתקות",
       "summaryBullets": [
         "הודעה רשמית מחברת הטכנולוגיה המובילה",
         "צפי להשפעה משמעותית על השוק",
@@ -13,45 +13,22 @@
       ],
       "category": "מחקר",
       "source": "OpenAI Blog",
-      "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research",
+      "sourceUrl": "https://openai.com/index/voyager",
       "sourceType": "official",
       "sourceTypeHebrew": "מקור רשמי",
       "sourceIcon": "verified",
       "favicon": "/favicons/openai-com.ico",
-      "timeAgo": "לפני 2 ימים",
+      "timeAgo": "לפני 3 שעות",
       "isBreaking": true,
       "isVerified": true,
       "isHebrew": false
     },
     {
       "id": 2,
-      "title": "איך בנינו ממשק משתמש חכם ב- ChatGPT",
-      "originalTitle": "How we built Intelligent UI in ChatGPT",
-      "headline": "שבב חדש מבטיח ביצועים מרשימים",
-      "summary": "איך בנינו ממשק משתמש חכם ב- ChatGPT. שבב חדש מבטיח ביצועים מרשימים",
-      "summaryBullets": [
-        "הודעה רשמית מחברת הטכנולוגיה המובילה",
-        "צפי להשפעה משמעותית על השוק",
-        "פרטים מלאים בקישור המקורי"
-      ],
-      "category": "חומרה",
-      "source": "OpenAI Blog",
-      "sourceUrl": "https://openai.com/index/how-we-built-intelligent-ui",
-      "sourceType": "official",
-      "sourceTypeHebrew": "מקור רשמי",
-      "sourceIcon": "verified",
-      "favicon": "/favicons/openai-com.ico",
-      "timeAgo": "לפני 2 ימים",
-      "isBreaking": false,
-      "isVerified": true,
-      "isHebrew": false
-    },
-    {
-      "id": 3,
-      "title": "הכירו את GPT -Live-1.2 עם וידאו דו-כיווני מלא",
-      "originalTitle": "Introducing GPT-Live-1.2 with full-duplex video",
+      "title": "GPT -אדה עוזרת לפיזיקאים להתקדם בפתרון בעיות בנות עשרות שנים",
+      "originalTitle": "GPT-Ada helps physicists make progress on decades-old problems",
       "headline": "התקדמות משמעותית בתחום",
-      "summary": "הכירו את GPT -Live-1.2 עם וידאו דו-כיווני מלא. התקדמות משמעותית בתחום",
+      "summary": "GPT -אדה עוזרת לפיזיקאים להתקדם בפתרון בעיות בנות עשרות שנים. התקדמות משמעותית בתחום",
       "summaryBullets": [
         "הודעה רשמית מחברת הטכנולוגיה המובילה",
         "צפי להשפעה משמעותית על השוק",
@@ -59,12 +36,35 @@
       ],
       "category": "מחקר",
       "source": "OpenAI Blog",
-      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
+      "sourceUrl": "https://openai.com/index/gpt-ada-physics",
       "sourceType": "official",
       "sourceTypeHebrew": "מקור רשמי",
       "sourceIcon": "verified",
       "favicon": "/favicons/openai-com.ico",
-      "timeAgo": "לפני 2 ימים",
+      "timeAgo": "לפני 11 שעות",
+      "isBreaking": false,
+      "isVerified": true,
+      "isHebrew": false
+    },
+    {
+      "id": 3,
+      "title": "הדור הבא של פיתוח משחקים",
+      "originalTitle": "The next generation of game development",
+      "headline": "פיתוח חדש פותח אפשרויות",
+      "summary": "הדור הבא של פיתוח משחקים. פיתוח חדש פותח אפשרויות",
+      "summaryBullets": [
+        "הודעה רשמית מחברת הטכנולוגיה המובילה",
+        "צפי להשפעה משמעותית על השוק",
+        "פרטים מלאים בקישור המקורי"
+      ],
+      "category": "מחקר",
+      "source": "OpenAI Blog",
+      "sourceUrl": "https://openai.com/index/next-generation-game-development",
+      "sourceType": "official",
+      "sourceTypeHebrew": "מקור רשמי",
+      "sourceIcon": "verified",
+      "favicon": "/favicons/openai-com.ico",
+      "timeAgo": "לפני 11 שעות",
       "isBreaking": false,
       "isVerified": true,
       "isHebrew": false
@@ -73,8 +73,8 @@
       "id": 4,
       "title": "במה חברות צריכות להשקיע כאשר מודלי בינה מלאכותית ממשיכים להשתפר?",
       "originalTitle": "What Should Companies Invest in When AI Models Keep Getting Better?",
-      "headline": "מחקר חדש חושף תובנות מרתקות",
-      "summary": "במה חברות צריכות להשקיע כאשר מודלי בינה מלאכותית ממשיכים להשתפר?. מחקר חדש חושף תובנות מרתקות",
+      "headline": "פיתוח חדש פותח אפשרויות",
+      "summary": "במה חברות צריכות להשקיע כאשר מודלי בינה מלאכותית ממשיכים להשתפר?. פיתוח חדש פותח אפשרויות",
       "summaryBullets": [
         "הודעה רשמית מחברת הטכנולוגיה המובילה",
         "צפי להשפעה משמעותית על השוק",
@@ -87,7 +87,7 @@
       "sourceTypeHebrew": "מקור רשמי",
       "sourceIcon": "verified",
       "favicon": "/favicons/nvidia-com.ico",
-      "timeAgo": "לפני 5 ימים",
+      "timeAgo": "לפני 7 ימים",
       "isBreaking": false,
       "isVerified": true,
       "isHebrew": false
@@ -110,7 +110,7 @@
       "sourceTypeHebrew": "מקור רשמי",
       "sourceIcon": "verified",
       "favicon": "/favicons/nvidia-com.ico",
-      "timeAgo": "לפני 11 ימים",
+      "timeAgo": "לפני 13 ימים",
       "isBreaking": false,
       "isVerified": true,
       "isHebrew": false
@@ -119,8 +119,8 @@
       "id": 6,
       "title": "התעשייה האמריקאית זקוקה לכם, אומרים הספקים של NVIDIA",
       "originalTitle": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-      "headline": "מחקר חדש חושף תובנות מרתקות",
-      "summary": "התעשייה האמריקאית זקוקה לכם, אומרים הספקים של NVIDIA. מחקר חדש חושף תובנות מרתקות",
+      "headline": "התקדמות משמעותית בתחום",
+      "summary": "התעשייה האמריקאית זקוקה לכם, אומרים הספקים של NVIDIA. התקדמות משמעותית בתחום",
       "summaryBullets": [
         "הודעה רשמית מחברת הטכנולוגיה המובילה",
         "צפי להשפעה משמעותית על השוק",
@@ -133,16 +133,16 @@
       "sourceTypeHebrew": "מקור רשמי",
       "sourceIcon": "verified",
       "favicon": "/favicons/nvidia-com.ico",
-      "timeAgo": "לפני 12 ימים",
+      "timeAgo": "לפני 13 ימים",
       "isBreaking": false,
       "isVerified": true,
       "isHebrew": false
     },
     {
       "id": 7,
-      "title": "חזל״ש: דירקטוריון Nvidia מחזיר את ג&#39;נסן הואנג למנכ&quot;ל. בינה מלאכותית בטלגרם - t.me/AI_tg_il",
+      "title": "😏 😏 בינה מלאכותית בטלגרם - t.me/AI_tg_il",
       "headline": "עדכון מקומי מקהילת AI בישראל",
-      "summary": "חזל״ש: דירקטוריון Nvidia מחזיר את ג&#39;נסן הואנג למנכ&quot;ל. בינה מלאכותית בטלגרם - t.me/AI_tg_il",
+      "summary": "😏 😏 בינה מלאכותית בטלגרם - t.me/AI_tg_il",
       "summaryBullets": [
         "עדכון חדש מקהילת ה-AI הישראלית",
         "מידע רלוונטי לשוק המקומי",
@@ -162,9 +162,9 @@
     },
     {
       "id": 8,
-      "title": "המניה טסה בפרה-מרקט 30%&#33;",
+      "title": "🤣 🤣 🤣 🤣 בינה מלאכותית בטלגרם - t.me/AI_tg_il",
       "headline": "עדכון מקומי מקהילת AI בישראל",
-      "summary": "המניה טסה בפרה-מרקט 30%&#33;",
+      "summary": "🤣 🤣 🤣 🤣 בינה מלאכותית בטלגרם - t.me/AI_tg_il",
       "summaryBullets": [
         "עדכון חדש מקהילת ה-AI הישראלית",
         "מידע רלוונטי לשוק המקומי",
@@ -200,17 +200,17 @@
       "sourceTypeHebrew": "חדשות טכנולוגיה",
       "sourceIcon": "tech",
       "favicon": "/favicons/techcrunch-com.ico",
-      "timeAgo": "לפני 129 ימים",
+      "timeAgo": "לפני 130 ימים",
       "isBreaking": false,
       "isVerified": false,
       "isHebrew": false
     },
     {
       "id": 10,
-      "title": "Converge Bio גייסה 25 מיליון דולר, בתמיכת Bessemer ומנהלים מ- Meta , OpenAI , Wiz",
+      "title": "Converge Bio מגייסת 25 מיליון דולר, בתמיכת Bessemer ומנהלים מ- Meta , OpenAI , Wiz",
       "originalTitle": "Converge Bio raises $25M, backed by Bessemer and execs from Meta, OpenAI, Wiz",
-      "headline": "משקיעים מאמינים בטכנולוגיה",
-      "summary": "Converge Bio גייסה 25 מיליון דולר, בתמיכת Bessemer ומנהלים מ- Meta , OpenAI , Wiz. משקיעים מאמינים בטכנולוגיה",
+      "headline": "השקעה ענקית מעידה על פוטנציאל",
+      "summary": "Converge Bio מגייסת 25 מיליון דולר, בתמיכת Bessemer ומנהלים מ- Meta , OpenAI , Wiz. השקעה ענקית מעידה על פוטנציאל",
       "summaryBullets": [
         "סיקור מקיף מאתר טכנולוגיה מוביל",
         "ניתוח השלכות על התעשייה",
@@ -223,7 +223,7 @@
       "sourceTypeHebrew": "חדשות טכנולוגיה",
       "sourceIcon": "tech",
       "favicon": "/favicons/techcrunch-com.ico",
-      "timeAgo": "לפני 341 ימים",
+      "timeAgo": "לפני 342 ימים",
       "isBreaking": false,
       "isVerified": false,
       "isHebrew": false
@@ -266,7 +266,7 @@
       "category": "וידאו"
     }
   ],
-  "lastUpdated": "2026-12-20T13:56:31.212Z",
+  "lastUpdated": "2026-12-21T17:24:01.327Z",
   "sources": {
     "official": [
       "OpenAI Blog",
