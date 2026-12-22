@@ -2,10 +2,33 @@
   "news": [
     {
       "id": 1,
+      "title": "פתיחת משרד OpenAI בקנדה",
+      "originalTitle": "Opening an OpenAI Office in Canada",
+      "headline": "מחקר חדש חושף תובנות מרתקות",
+      "summary": "פתיחת משרד OpenAI בקנדה. מחקר חדש חושף תובנות מרתקות",
+      "summaryBullets": [
+        "הודעה רשמית מחברת הטכנולוגיה המובילה",
+        "צפי להשפעה משמעותית על השוק",
+        "פרטים מלאים בקישור המקורי"
+      ],
+      "category": "מחקר",
+      "source": "OpenAI Blog",
+      "sourceUrl": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "sourceType": "official",
+      "sourceTypeHebrew": "מקור רשמי",
+      "sourceIcon": "verified",
+      "favicon": "/favicons/openai-com.ico",
+      "timeAgo": "לפני 15 שעות",
+      "isBreaking": true,
+      "isVerified": true,
+      "isHebrew": false
+    },
+    {
+      "id": 2,
       "title": "הכירו את OpenAI Voyager",
       "originalTitle": "Introducing OpenAI Voyager",
-      "headline": "מחקר חדש חושף תובנות מרתקות",
-      "summary": "הכירו את OpenAI Voyager. מחקר חדש חושף תובנות מרתקות",
+      "headline": "פיתוח חדש פותח אפשרויות",
+      "summary": "הכירו את OpenAI Voyager. פיתוח חדש פותח אפשרויות",
       "summaryBullets": [
         "הודעה רשמית מחברת הטכנולוגיה המובילה",
         "צפי להשפעה משמעותית על השוק",
@@ -18,13 +41,13 @@
       "sourceTypeHebrew": "מקור רשמי",
       "sourceIcon": "verified",
       "favicon": "/favicons/openai-com.ico",
-      "timeAgo": "לפני 3 שעות",
-      "isBreaking": true,
+      "timeAgo": "לפני יום",
+      "isBreaking": false,
       "isVerified": true,
       "isHebrew": false
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "GPT -אדה עוזרת לפיזיקאים להתקדם בפתרון בעיות בנות עשרות שנים",
       "originalTitle": "GPT-Ada helps physicists make progress on decades-old problems",
       "headline": "התקדמות משמעותית בתחום",
@@ -41,30 +64,7 @@
       "sourceTypeHebrew": "מקור רשמי",
       "sourceIcon": "verified",
       "favicon": "/favicons/openai-com.ico",
-      "timeAgo": "לפני 11 שעות",
-      "isBreaking": false,
-      "isVerified": true,
-      "isHebrew": false
-    },
-    {
-      "id": 3,
-      "title": "הדור הבא של פיתוח משחקים",
-      "originalTitle": "The next generation of game development",
-      "headline": "פיתוח חדש פותח אפשרויות",
-      "summary": "הדור הבא של פיתוח משחקים. פיתוח חדש פותח אפשרויות",
-      "summaryBullets": [
-        "הודעה רשמית מחברת הטכנולוגיה המובילה",
-        "צפי להשפעה משמעותית על השוק",
-        "פרטים מלאים בקישור המקורי"
-      ],
-      "category": "מחקר",
-      "source": "OpenAI Blog",
-      "sourceUrl": "https://openai.com/index/next-generation-game-development",
-      "sourceType": "official",
-      "sourceTypeHebrew": "מקור רשמי",
-      "sourceIcon": "verified",
-      "favicon": "/favicons/openai-com.ico",
-      "timeAgo": "לפני 11 שעות",
+      "timeAgo": "לפני יום",
       "isBreaking": false,
       "isVerified": true,
       "isHebrew": false
@@ -73,8 +73,8 @@
       "id": 4,
       "title": "במה חברות צריכות להשקיע כאשר מודלי בינה מלאכותית ממשיכים להשתפר?",
       "originalTitle": "What Should Companies Invest in When AI Models Keep Getting Better?",
-      "headline": "פיתוח חדש פותח אפשרויות",
-      "summary": "במה חברות צריכות להשקיע כאשר מודלי בינה מלאכותית ממשיכים להשתפר?. פיתוח חדש פותח אפשרויות",
+      "headline": "מחקר חדש חושף תובנות מרתקות",
+      "summary": "במה חברות צריכות להשקיע כאשר מודלי בינה מלאכותית ממשיכים להשתפר?. מחקר חדש חושף תובנות מרתקות",
       "summaryBullets": [
         "הודעה רשמית מחברת הטכנולוגיה המובילה",
         "צפי להשפעה משמעותית על השוק",
@@ -96,8 +96,8 @@
       "id": 5,
       "title": "המחשב של Perplexity פועל על עיבוד מואץ של NVIDIA , ומאיץ את הפרודוקטיביות ב- NVIDIA",
       "originalTitle": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-      "headline": "פיתוח חדש פותח אפשרויות",
-      "summary": "המחשב של Perplexity פועל על עיבוד מואץ של NVIDIA , ומאיץ את הפרודוקטיביות ב- NVIDIA. פיתוח חדש פותח אפשרויות",
+      "headline": "התקדמות משמעותית בתחום",
+      "summary": "המחשב של Perplexity פועל על עיבוד מואץ של NVIDIA , ומאיץ את הפרודוקטיביות ב- NVIDIA. התקדמות משמעותית בתחום",
       "summaryBullets": [
         "הודעה רשמית מחברת הטכנולוגיה המובילה",
         "צפי להשפעה משמעותית על השוק",
@@ -133,16 +133,16 @@
       "sourceTypeHebrew": "מקור רשמי",
       "sourceIcon": "verified",
       "favicon": "/favicons/nvidia-com.ico",
-      "timeAgo": "לפני 13 ימים",
+      "timeAgo": "לפני 14 ימים",
       "isBreaking": false,
       "isVerified": true,
       "isHebrew": false
     },
     {
       "id": 7,
-      "title": "😏 😏 בינה מלאכותית בטלגרם - t.me/AI_tg_il",
+      "title": "☁️ גבר מקצרין נאשם שתכנן לרצוח את אשתו בעקבות סכסוך ביניהם, ושיתף את מודל הבינה המלאכותית &quot;קלוד&quot; בכוונותיו. מערכות הבטיחות של &quot;קלוד&quo...",
       "headline": "עדכון מקומי מקהילת AI בישראל",
-      "summary": "😏 😏 בינה מלאכותית בטלגרם - t.me/AI_tg_il",
+      "summary": "☁️ גבר מקצרין נאשם שתכנן לרצוח את אשתו בעקבות סכסוך ביניהם, ושיתף את מודל הבינה המלאכותית &quot;קלוד&quot; בכוונותיו. מערכות הבטיחות של &quot;קלוד&quo...",
       "summaryBullets": [
         "עדכון חדש מקהילת ה-AI הישראלית",
         "מידע רלוונטי לשוק המקומי",
@@ -162,9 +162,9 @@
     },
     {
       "id": 8,
-      "title": "🤣 🤣 🤣 🤣 בינה מלאכותית בטלגרם - t.me/AI_tg_il",
+      "title": "טלגרם מוסיפה פיד For You נראה לא רע בכלל בינה מלאכותית בטלגרם - t.me/AI_tg_il",
       "headline": "עדכון מקומי מקהילת AI בישראל",
-      "summary": "🤣 🤣 🤣 🤣 בינה מלאכותית בטלגרם - t.me/AI_tg_il",
+      "summary": "טלגרם מוסיפה פיד For You נראה לא רע בכלל בינה מלאכותית בטלגרם - t.me/AI_tg_il",
       "summaryBullets": [
         "עדכון חדש מקהילת ה-AI הישראלית",
         "מידע רלוונטי לשוק המקומי",
@@ -186,8 +186,8 @@
       "id": 9,
       "title": "ככל שגוברים החששות בנוגע לבטיחות הבינה המלאכותית, שלושה חלוצים טוענים שיש להישאר פתוחים",
       "originalTitle": "As AI safety concerns mount, three pioneers make the case for staying open",
-      "headline": "התקדמות משמעותית בתחום",
-      "summary": "ככל שגוברים החששות בנוגע לבטיחות הבינה המלאכותית, שלושה חלוצים טוענים שיש להישאר פתוחים. התקדמות משמעותית בתחום",
+      "headline": "פיתוח חדש פותח אפשרויות",
+      "summary": "ככל שגוברים החששות בנוגע לבטיחות הבינה המלאכותית, שלושה חלוצים טוענים שיש להישאר פתוחים. פיתוח חדש פותח אפשרויות",
       "summaryBullets": [
         "סיקור מקיף מאתר טכנולוגיה מוביל",
         "ניתוח השלכות על התעשייה",
@@ -200,17 +200,17 @@
       "sourceTypeHebrew": "חדשות טכנולוגיה",
       "sourceIcon": "tech",
       "favicon": "/favicons/techcrunch-com.ico",
-      "timeAgo": "לפני 130 ימים",
+      "timeAgo": "לפני 131 ימים",
       "isBreaking": false,
       "isVerified": false,
       "isHebrew": false
     },
     {
       "id": 10,
-      "title": "Converge Bio מגייסת 25 מיליון דולר, בתמיכת Bessemer ומנהלים מ- Meta , OpenAI , Wiz",
+      "title": "Converge Bio גייסה 25 מיליון דולר, בתמיכת Bessemer ומנהלים מ- Meta , ‏ OpenAI , ‏Wiz",
       "originalTitle": "Converge Bio raises $25M, backed by Bessemer and execs from Meta, OpenAI, Wiz",
       "headline": "השקעה ענקית מעידה על פוטנציאל",
-      "summary": "Converge Bio מגייסת 25 מיליון דולר, בתמיכת Bessemer ומנהלים מ- Meta , OpenAI , Wiz. השקעה ענקית מעידה על פוטנציאל",
+      "summary": "Converge Bio גייסה 25 מיליון דולר, בתמיכת Bessemer ומנהלים מ- Meta , ‏ OpenAI , ‏Wiz. השקעה ענקית מעידה על פוטנציאל",
       "summaryBullets": [
         "סיקור מקיף מאתר טכנולוגיה מוביל",
         "ניתוח השלכות על התעשייה",
@@ -223,7 +223,7 @@
       "sourceTypeHebrew": "חדשות טכנולוגיה",
       "sourceIcon": "tech",
       "favicon": "/favicons/techcrunch-com.ico",
-      "timeAgo": "לפני 342 ימים",
+      "timeAgo": "לפני 343 ימים",
       "isBreaking": false,
       "isVerified": false,
       "isHebrew": false
@@ -266,7 +266,7 @@
       "category": "וידאו"
     }
   ],
-  "lastUpdated": "2026-12-21T17:24:01.327Z",
+  "lastUpdated": "2026-12-22T15:25:06.071Z",
   "sources": {
     "official": [
       "OpenAI Blog",
